@@ -25,17 +25,24 @@ export const App = () => {
     setShowConfirmation(true);
   };
 
-  const handleConfirm = () => {
-    const subject = encodeURIComponent('Love Response from Your Special Someone!');
-    const body = encodeURIComponent(
-      `Hey! Here are the responses:\n\n` +
-      `Said YES!\n` +
-      `Chosen Date: ${dateChoice}\n` +
-      `Activity: ${activityChoice}\n` +
-      `Message: ${personalMessage || '(No message)'}\n\n` +
-      `Sent with love`
-    );
-    window.open(`mailto:nrakeshnataraj@gmail.com?subject=${subject}&body=${body}`, '_blank');
+  const handleConfirm = async () => {
+    try {
+      await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          access_key: '17c5178d-9be6-4f2e-8cb4-4d982507836a',
+          subject: 'Love Response from Your Special Someone! 💕',
+          from_name: 'Love Webpage',
+          answer: 'Said YES! 💝',
+          chosen_date: dateChoice,
+          activity: activityChoice,
+          message: personalMessage || '(No message)',
+        }),
+      });
+    } catch (e) {
+      // still proceed to thank you page even if send fails
+    }
     setShowConfirmation(false);
     setCurrentPage(4);
   };
