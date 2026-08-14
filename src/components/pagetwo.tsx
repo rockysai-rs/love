@@ -113,21 +113,24 @@ const PageTwo: React.FC<PageTwoProps> = ({ onNext }) => {
 
 const styles: Record<string, React.CSSProperties> = {
   page: {
-    minHeight: '100vh',
+    height: '100vh',
     display: 'flex',
     alignItems: 'center',
     justifyContent: 'center',
     background: 'linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)',
     padding: '1rem',
+    overflow: 'hidden',
   },
   card: {
     background: 'rgba(255,255,255,0.95)',
     borderRadius: '24px',
-    padding: '2.5rem 2rem',
+    padding: '2rem 1.5rem',
     textAlign: 'center',
     boxShadow: '0 20px 60px rgba(0,0,0,0.15)',
     maxWidth: '450px',
     width: '100%',
+    maxHeight: '85vh',
+    overflowY: 'auto',
   },
   emoji: { fontSize: '3rem', marginBottom: '0.5rem' },
   question: { fontSize: '1.6rem', color: '#7c3aed', fontFamily: '"Georgia", serif', marginBottom: '0.5rem' },

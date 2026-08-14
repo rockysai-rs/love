@@ -174,10 +174,10 @@ const animationCSS = `
 `;
 
 const styles: Record<string, React.CSSProperties> = {
-  page: { minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(135deg, #ff9a9e 0%, #fad0c4 50%, #ffecd2 100%)', position: 'relative', overflow: 'hidden', padding: '1rem' },
+  page: { height: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(135deg, #ff9a9e 0%, #fad0c4 50%, #ffecd2 100%)', position: 'relative', overflow: 'hidden', padding: '1rem' },
   heartsBackground: { position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', pointerEvents: 'none', overflow: 'hidden' },
   floatingHeart: { position: 'absolute', fontSize: '1.8rem', animation: 'floatUp 5s ease-in infinite', bottom: '-30px' },
-  card: { background: 'rgba(255,255,255,0.95)', borderRadius: '24px', padding: '3rem 2.5rem', textAlign: 'center', boxShadow: '0 20px 60px rgba(0,0,0,0.15)', maxWidth: '480px', width: '100%', position: 'relative', zIndex: 1 },
+  card: { background: 'rgba(255,255,255,0.95)', borderRadius: '24px', padding: '2rem 1.5rem', textAlign: 'center', boxShadow: '0 20px 60px rgba(0,0,0,0.15)', maxWidth: '480px', width: '100%', position: 'relative', zIndex: 1, maxHeight: '85vh', overflowY: 'auto' },
   emoji: { fontSize: '4rem', marginBottom: '1rem' },
   title: { fontSize: '2rem', color: '#e74c7d', fontFamily: '"Georgia", serif', marginBottom: '1.5rem' },
   messageBox: { background: '#fff5f7', borderRadius: '16px', padding: '1.5rem', marginBottom: '1.5rem', border: '1px solid #fde2e8' },
@@ -185,7 +185,7 @@ const styles: Record<string, React.CSSProperties> = {
   signature: { fontSize: '1.1rem', color: '#999', fontStyle: 'italic', marginTop: '1rem' },
   signatureName: { fontSize: '1.3rem', color: '#e74c7d', fontWeight: 'bold', fontStyle: 'normal' },
   sideButton: { marginTop: '2rem', padding: '12px 24px', fontSize: '1rem', background: 'linear-gradient(135deg, #ff6b9d, #e74c7d)', color: '#fff', border: 'none', borderRadius: '50px', cursor: 'pointer', fontWeight: 'bold', boxShadow: '0 4px 15px rgba(231,76,125,0.3)' },
-  fullPage: { minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative', overflow: 'hidden' },
+  fullPage: { height: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative', overflow: 'hidden' },
   particlesContainer: { position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', pointerEvents: 'none', overflow: 'hidden' },
   particle: { position: 'absolute', bottom: '-50px', animation: 'particleRise 6s ease-in-out infinite', opacity: 0.6 },
   zoomContent: { display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', textAlign: 'center', padding: '2rem', position: 'relative', zIndex: 1 },
@@ -195,7 +195,7 @@ const styles: Record<string, React.CSSProperties> = {
   yesNoRow: { display: 'flex', gap: '1.5rem', justifyContent: 'center', flexWrap: 'wrap' },
   yesBtn: { padding: '14px 28px', fontSize: '1.05rem', background: 'rgba(255,255,255,0.95)', color: '#e74c7d', border: 'none', borderRadius: '50px', cursor: 'pointer', fontWeight: 'bold', boxShadow: '0 6px 25px rgba(0,0,0,0.25)' },
   noBtn: { padding: '14px 28px', fontSize: '1.05rem', background: 'linear-gradient(135deg, #e74c7d, #ff6b9d)', color: '#fff', border: 'none', borderRadius: '50px', cursor: 'pointer', fontWeight: 'bold', boxShadow: '0 6px 25px rgba(231,76,125,0.4)' },
-  finalPage: { minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(135deg, #000000, #05050f, #0a0015, #1a0533)', position: 'relative', overflow: 'hidden' },
+  finalPage: { height: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(135deg, #000000, #05050f, #0a0015, #1a0533)', position: 'relative', overflow: 'hidden' },
   starsBackground: { position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', pointerEvents: 'none' },
   star: { position: 'absolute', color: '#fff', fontSize: '3px', animation: 'twinkle 3s ease-in-out infinite' },
   shootingStar: { position: 'absolute', top: '25%', left: '0', width: '100px', height: '2px', background: 'linear-gradient(90deg, transparent, #fff, transparent)', animation: 'shootAcross 5s linear infinite', opacity: 0.6 },

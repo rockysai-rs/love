@@ -66,8 +66,8 @@ const PageThree: React.FC<PageThreeProps> = ({ onNext }) => {
 };
 
 const styles: Record<string, React.CSSProperties> = {
-  page: { minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%)', padding: '1rem' },
-  card: { background: 'rgba(255,255,255,0.95)', borderRadius: '24px', padding: '2.5rem 2rem', textAlign: 'center', boxShadow: '0 20px 60px rgba(0,0,0,0.15)', maxWidth: '500px', width: '100%', maxHeight: '90vh', overflowY: 'auto' },
+  page: { height: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%)', padding: '1rem', overflow: 'hidden' },
+  card: { background: 'rgba(255,255,255,0.95)', borderRadius: '24px', padding: '2rem 1.5rem', textAlign: 'center', boxShadow: '0 20px 60px rgba(0,0,0,0.15)', maxWidth: '500px', width: '100%', maxHeight: '85vh', overflowY: 'auto' },
   emoji: { fontSize: '3.5rem', marginBottom: '0.5rem' },
   question: { fontSize: '1.5rem', color: '#e74c7d', fontFamily: '"Georgia", serif', marginBottom: '0.5rem' },
   subtitle: { color: '#888', fontSize: '0.95rem', marginBottom: '1.5rem' },

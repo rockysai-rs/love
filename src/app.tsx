@@ -59,6 +59,10 @@ export const App = () => {
           100% { transform: translateY(-100vh) rotate(720deg); opacity: 0; }
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
+        html, body, #root {
+          height: 100%;
+          overflow: hidden;
+        }
       `}</style>
       {currentPage === 1 && <PageOne onNext={handlePageOneNext} />}
       {currentPage === 2 && <PageTwo onNext={handlePageTwoNext} />}
