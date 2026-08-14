@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import PageOne from './components/PageOne';
-import PageTwo from './components/PageTwo';
-import PageThree from './components/PageThree';
-import PageFour from './components/PageFour';
+import PageOne from './components/pageone';
+import PageTwo from './components/pagetwo';
+import PageThree from './components/pagethree';
+import PageFour from './components/pagefour';
 import ConfirmationModal from './components/ConfirmationModal';
 
 export const App = () => {
