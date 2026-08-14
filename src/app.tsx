@@ -10,7 +10,7 @@ export const App = () => {
   const [dateChoice, setDateChoice] = useState('');
   const [activityChoice, setActivityChoice] = useState('');
   const [personalMessage, setPersonalMessage] = useState('');
-  const [showConfirmation, setShowConfirmation] = useState(false);
+  const [showConfirmation, setShowConfirmation] = useState(false); 
 
   const handlePageOneNext = () => setCurrentPage(2);
 
